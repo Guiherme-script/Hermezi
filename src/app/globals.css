@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #1A1A2E;
+  --color-secondary: #0F3460;
+  --color-accent: #E94560;
+  --color-success: #00B894;
+  --color-alert: #F39C12;
+  --color-surface: #F0F2F5;
+
+  --color-kanban-briefing: #6C5CE7;
+  --color-kanban-copy: #FDCB6E;
+  --color-kanban-producao: #F39C12;
+  --color-kanban-revisao: #00CEC9;
+  --color-kanban-entregue: #00B894;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
